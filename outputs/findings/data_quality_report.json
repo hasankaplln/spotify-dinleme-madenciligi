@@ -1,0 +1,215 @@
+{
+  "generated_at_utc": "2026-12-19T17:54:32Z",
+  "overall_score": 96.2,
+  "summary_counts": {
+    "total_checks": 8,
+    "pass": 7,
+    "warn": 1,
+    "fail": 0
+  },
+  "dataset_overview": {
+    "total_rows": 39367,
+    "unique_users": 100,
+    "unique_artists": 10768,
+    "unique_tracks": 25635,
+    "total_sessions": 4538,
+    "date_range": [
+      "2005-07-08",
+      "2026-12-19"
+    ],
+    "total_hours_played": 2895.33
+  },
+  "checks": [
+    {
+      "id": "QC-01",
+      "name": "Şema ve Zorunlu Sütun Bütünlüğü",
+      "status": "PASS",
+      "metric": "9/9 sütun mevcut",
+      "detail": "Tüm zorunlu sütunlar eksiksiz."
+    },
+    {
+      "id": "QC-02",
+      "name": "Eksik Değer (Null / Boş Metin) Kontrolü",
+      "status": "PASS",
+      "metric": "0 eksik hücre (%0.000)",
+      "detail": "Temel sütunlarda hiç eksik veya boş metin kaydı yok."
+    },
+    {
+      "id": "QC-03",
+      "name": "Mükerrer Kayıt (Duplicate) Kontrolü",
+      "status": "PASS",
+      "metric": "0 mükerrer satır",
+      "detail": "Kullanıcı + zaman + sanatçı + şarkı kombinasyonunda tekrar yok."
+    },
+    {
+      "id": "QC-04",
+      "name": "Zaman Damgası ve Kronolojik Sıra Kontrolü",
+      "status": "PASS",
+      "metric": "2005-07-08 → 2026-12-19",
+      "detail": "Gelecek tarihli kayıt: 0. Kullanıcı içi kronolojik sıralama: Doğru"
+    },
+    {
+      "id": "QC-05",
+      "name": "Dinleme Süresi ve Aykırı Değer (Outlier) Kontrolü",
+      "status": "PASS",
+      "metric": "IQR üst sınırı: 8.73 dk (1302 kayıt üstünde)",
+      "detail": "<1 sn hatalı kayıt: 0, >60 dk anomali: 0. Medyan parça süresi: 3.99 dk."
+    },
+    {
+      "id": "QC-06",
+      "name": "Kullanıcı Kapsama ve Asgari Veri Büyüklüğü (≥5.000 Satır)",
+      "status": "PASS",
+      "metric": "100 kullanıcı, 39,367 satır",
+      "detail": "Kişi başı kayıt — En az: 154, Medyan: 400, En çok: 400."
+    },
+    {
+      "id": "QC-07",
+      "name": "Müzik Türü (Last.fm Etiket) Zenginleştirme Kapsamı",
+      "status": "WARN",
+      "metric": "%10.5 etiketli (48 benzersiz tür)",
+      "detail": "Last.fm artist.getTopTags API önbelleği üzerinden tür eşleştirmesi değerlendirildi."
+    },
+    {
+      "id": "QC-08",
+      "name": "Dinleme Oturumu (Session) Bütünlüğü",
+      "status": "PASS",
+      "metric": "4,538 oturum (ort. 8.7 şarkı/oturum)",
+      "detail": "Negatif boşluk süresi: 0, boş oturum: 0. Medyan oturum süresi: 20.2 dk."
+    }
+  ],
+  "column_profiles": [
+    {
+      "column": "user_id",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 100
+    },
+    {
+      "column": "user_hash",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 100
+    },
+    {
+      "column": "played_at",
+      "dtype": "datetime64[us, UTC]",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 39128
+    },
+    {
+      "column": "artist_name",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 10768
+    },
+    {
+      "column": "track_name",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 25635
+    },
+    {
+      "column": "album_name",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 13063
+    },
+    {
+      "column": "primary_genre",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 51
+    },
+    {
+      "column": "loved",
+      "dtype": "int64",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 2
+    },
+    {
+      "column": "source",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 2
+    },
+    {
+      "column": "ms_played",
+      "dtype": "int64",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 11953
+    },
+    {
+      "column": "gap_minutes",
+      "dtype": "float64",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 5726
+    },
+    {
+      "column": "is_new_session",
+      "dtype": "bool",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 2
+    },
+    {
+      "column": "session_id",
+      "dtype": "int64",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 4538
+    },
+    {
+      "column": "minutes_played",
+      "dtype": "float64",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 5814
+    },
+    {
+      "column": "is_skipped",
+      "dtype": "bool",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 2
+    },
+    {
+      "column": "hour",
+      "dtype": "int32",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 24
+    },
+    {
+      "column": "day_of_week",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 7
+    },
+    {
+      "column": "is_weekend",
+      "dtype": "bool",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 2
+    },
+    {
+      "column": "day_period",
+      "dtype": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 4
+    }
+  ]
+}

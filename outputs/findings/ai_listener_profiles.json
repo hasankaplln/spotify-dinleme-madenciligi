@@ -1,0 +1,1307 @@
+{
+  "generated_at_utc": "2026-12-21T11:27:17.322709+00:00",
+  "model": "cached",
+  "total_profiles": 100,
+  "profiles": {
+    "LP-01": {
+      "catalog": "LP-01",
+      "persona_title": "Salı Akşamı Rockçısı",
+      "vibe_tag": "Dinamik & Nostaljik",
+      "summary": "Salı günleri saat 21:00 zirve yaparken, toplam 84 oturumda 400 şarkı dinleyen bu profil en çok Linkin Park çalıyor.",
+      "highlights": [
+        "Toplam 124 farklı sanatçı keşfedildi",
+        "Oturum başına ortalama 4.8 parça çalındı",
+        "Hafta sonu dinleme oranı yüzde 5.0"
+      ],
+      "recommended_mood": "Nostaljik Rock Antolojisi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-02": {
+      "catalog": "LP-02",
+      "persona_title": "Perşembe Emo Tutkunu",
+      "vibe_tag": "Melankolik & Yoğun",
+      "summary": "Perşembe günleri saat 16:00 civarında yoğunlaşan dinleyici, 51 oturumda American Football ağırlıklı emo türünü tüketiyor.",
+      "highlights": [
+        "En çok dinlenen sanatçı oranı yüzde 33.2",
+        "Hafta sonu dinleme oranı yüzde 44.8",
+        "Toplam 63 benzersiz sanatçıya yer verildi"
+      ],
+      "recommended_mood": "Hüzünlü Emo Akşamları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-03": {
+      "catalog": "LP-03",
+      "persona_title": "Gece Yarısı Yolcusu",
+      "vibe_tag": "Karanlık & Uzun Soluklu",
+      "summary": "Pazartesi gecesi saat 03:00'te zirve yapan 12 devasa oturumla, toplam çalmanın yüzde 80.5'ini geceleri gerçekleştiriyor.",
+      "highlights": [
+        "Oturum başına ortalama 33.3 parça çalındı",
+        "Medyan oturum süresi 93.8 dakika oldu",
+        "Gece dinleme oranı yüzde 80.5"
+      ],
+      "recommended_mood": "Gece Yarısı Ambient Yolculuğu",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-04": {
+      "catalog": "LP-04",
+      "persona_title": "Pazar Akşamı Eklektikleri",
+      "vibe_tag": "Canlı & Çeşitli",
+      "summary": "Pazar günleri saat 19:00'da zirveye ulaşan dinleyici, 170 farklı sanatçı arasından Bad Bunny dinlemeyi tercih ediyor.",
+      "highlights": [
+        "Sanatçı çeşitliliği oranı yüzde 42.5",
+        "Hafta sonu dinleme oranı yüzde 37.5",
+        "Toplam 58 oturum gerçekleştirildi"
+      ],
+      "recommended_mood": "Pazar Akşamı Harmanı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-05": {
+      "catalog": "LP-05",
+      "persona_title": "Öğle Vakti Groovelaştırıcısı",
+      "vibe_tag": "Ritmik & Derin",
+      "summary": "Salı günleri saat 13:00'te canlanan profil, 20 uzun oturumda Sampa the Great ve zengin bir ritim koleksiyonu dinliyor.",
+      "highlights": [
+        "Medyan oturum süresi 68.3 dakika sürdü",
+        "Oturum başına 20.0 parça çalındı",
+        "Gece dinleme oranı yüzde 36.5"
+      ],
+      "recommended_mood": "Öğle Ritimleri ve Caz",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-06": {
+      "catalog": "LP-06",
+      "persona_title": "Cuma Gecesi Hız Tutkunu",
+      "vibe_tag": "Enerjik & Akıcı",
+      "summary": "Cuma günleri saat 20:00'de zirve yapan dinleyici, 62 oturum boyunca Move ve anime tınıları eşliğinde müzik yapıyor.",
+      "highlights": [
+        "Toplam 66 farklı sanatçı keşfedildi",
+        "Hafta sonu dinleme oranı yüzde 22.2",
+        "Oturum başına ortalama 6.5 parça düştü"
+      ],
+      "recommended_mood": "Cuma Gecesi Hızı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-07": {
+      "catalog": "LP-07",
+      "persona_title": "Şafak Vakti Kaşifi",
+      "vibe_tag": "Deneysel & Gizemli",
+      "summary": "Çarşamba sabaha karşı 05:00'te zirve yapan bu gizemli dinleyici, Gary Numan eşliğinde gece boyu keşif yapıyor.",
+      "highlights": [
+        "Gece dinleme oranı yüzde 34.5",
+        "Hafta sonu dinleme oranı yüzde 6.8",
+        "Toplam 138 benzersiz sanatçı çalındı"
+      ],
+      "recommended_mood": "Şafak Vakti Elektronik",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-08": {
+      "catalog": "LP-08",
+      "persona_title": "Hafta Sonu Müzik Koleksiyoncusu",
+      "vibe_tag": "Özgür & Geniş",
+      "summary": "Pazar günleri saat 01:00'de zirveye çıkan dinleyici, 199 gibi çok yüksek bir sanatçı çeşitliliğiyle klasik rock çalıyor.",
+      "highlights": [
+        "Sanatçı çeşitliliği oranı yüzde 49.8",
+        "Hafta sonu dinleme oranı yüzde 50.2",
+        "En çok Jimi Hendrix tercih edildi"
+      ],
+      "recommended_mood": "Hafta Sonu Klasikleri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-09": {
+      "catalog": "LP-09",
+      "persona_title": "Cumartesi Funky Sahibi",
+      "vibe_tag": "Retro & Odaklı",
+      "summary": "Cumartesi akşamı saat 21:00'de coşan dinleyici, çalma sürelerinin yarısından fazlasını The Funkyverse ile geçiriyor.",
+      "highlights": [
+        "Top sanatçı payı yüzde 51.0",
+        "Hafta sonu dinleme oranı yüzde 47.2",
+        "Toplam 53 benzersiz sanatçı dinlendi"
+      ],
+      "recommended_mood": "Cumartesi Funky Partisi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-10": {
+      "catalog": "LP-10",
+      "persona_title": "Pazar Sabahı Gezgini",
+      "vibe_tag": "Akışkan & Keşifçi",
+      "summary": "Pazar günleri saat 10:00'de güne başlayan profil, 213 farklı sanatçı ile geniş bir müzikal yelpazede geziniyor.",
+      "highlights": [
+        "Sanatçı çeşitliliği oranı yüzde 53.2",
+        "Toplam 47 farklı oturum yapıldı",
+        "En çok The Beatles dinlendi"
+      ],
+      "recommended_mood": "Pazar Sabahı Akışı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-11": {
+      "catalog": "LP-11",
+      "persona_title": "Geceyarısı Post-Rock Gezgini",
+      "vibe_tag": "Derin & Atmosferik",
+      "summary": "Pazartesi geceleri saat 02:00'de zirve yapan bu dinleyici, Mogwai önderliğinde post-rock dünyasında derin oturumlar geçiriyor. 25 oturumda ortalama 16 parça ile gecenin sessizliğini paylaşıyor.",
+      "highlights": [
+        "Toplam 25 oturumda ortalama 16 parça dinlendi",
+        "Pazartesi geceleri saat 02:00'de zirve yapıldı",
+        "Mogwai sanatçısı yüzde 24.5 pay ile ilk sırada"
+      ],
+      "recommended_mood": "Geceyarısı Enstrümantal Akışları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-12": {
+      "catalog": "LP-12",
+      "persona_title": "Cuma Akşamı Kaşifi",
+      "vibe_tag": "Alternatif & Canlı",
+      "summary": "Cuma günleri saat 19:00 ritmiyle açılan bu profil, Guillemots odaklı geniş bir sanatçı yelpazesine sahip. 43 oturum boyunca dengeli ve çeşitli bir müzikal yolculuk sunuyor.",
+      "highlights": [
+        "100 farklı sanatçı ile yüzde 25 çeşitlilik oranı",
+        "Cuma akşamı saat 19:00'da yoğunlaşan dinlemeler",
+        "Guillemots yüzde 7.8 pay ile en çok dinlenen"
+      ],
+      "recommended_mood": "Hafta Sonu Geçiş Frekansları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-13": {
+      "catalog": "LP-13",
+      "persona_title": "Pazar Gecesi Gezgini",
+      "vibe_tag": "Eklektik & Geniş",
+      "summary": "Pazar geceleri saat 22:00'de yoğunlaşan bu dinleyici, 160 farklı sanatçı ile son derece geniş bir keşif alanı yaratıyor. Coldplay favorisiyle hafta sonunu sakin ve çok renkli kapatıyor.",
+      "highlights": [
+        "160 benzersiz sanatçı ile yüksek keşif oranı",
+        "Pazar gecesi saat 22:00'de zirve saat",
+        "Coldplay yüzde 6.8 pay ile ilk sırada"
+      ],
+      "recommended_mood": "Pazar Gecesi Panoraması",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-14": {
+      "catalog": "LP-14",
+      "persona_title": "Çarşamba Gündüz Maratoncusu",
+      "vibe_tag": "Hızlı & Dinamik",
+      "summary": "Çarşamba öğle saatlerinde 82 kısa oturumla öne çıkan bu dinleyici, Era ve Linkin Park ağırlıklı dinamik bir akış izliyor. Gece dinlemelerini neredeyse tamamen dışarıda bırakıyor.",
+      "highlights": [
+        "82 oturumda kısa ve odaklanmış dinleme alışkanlığı",
+        "Çarşamba günü saat 12:00'de zirve performans",
+        "Era sanatçısı yüzde 17.8 pay ile lider"
+      ],
+      "recommended_mood": "Öğle Molası Enerjisi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-15": {
+      "catalog": "LP-15",
+      "persona_title": "Cuma Akşamı Maratoncusu",
+      "vibe_tag": "Kesintisiz & Uzun",
+      "summary": "Cuma günleri saat 18:00'de başlayan ve hafta içine odaklanan bu dinleyici, 16 dev oturumda ortalama 25 parça tüketiyor. The Gaslight Anthem liderliğindeki uzun soluklu bir maraton sunuyor.",
+      "highlights": [
+        "Oturum başına ortalama 25.0 parça ile uzun seanslar",
+        "Cuma günü saat 18:00'de güçlü başlangıç",
+        "Hafta sonu dinleme oranı sıfır seviyesinde"
+      ],
+      "recommended_mood": "Kesintisiz Akşam Maratonu",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-16": {
+      "catalog": "LP-16",
+      "persona_title": "Pazar Gündüz Rockçısı",
+      "vibe_tag": "Enerjik & Odaklı",
+      "summary": "Pazar günleri saat 12:00 civarında Arctic Monkeys önderliğinde coşan bu dinleyici, 39 oturumda dengeli bir rota izliyor. Gündüz saatlerini rock ritimleriyle doldurmayı seviyor.",
+      "highlights": [
+        "Arctic Monkeys yüzde 16.2 pay ile açık ara favori",
+        "Pazar günü saat 12:00'de en yüksek dinleme",
+        "39 oturumda ortalama 10.3 parça tüketimi"
+      ],
+      "recommended_mood": "Pazar Gündüz Ritimleri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-17": {
+      "catalog": "LP-17",
+      "persona_title": "Salı Akşamı Koleksiyoncusu",
+      "vibe_tag": "Zengin & Çeşitli",
+      "summary": "Salı günleri saat 18:00'de kulaklığı takan bu dinleyici, 239 farklı sanatçıyla yüzde 59.8 gibi devasa bir çeşitlilik sunuyor. Myrath öncülüğünde geniş bir tür skalasında geziniyor.",
+      "highlights": [
+        "239 benzersiz sanatçı ile en yüksek çeşitlilik",
+        "Salı günü saat 18:00'de zirve saat",
+        "Myrath yüzde 8.8 pay ile ilk sırada yer alıyor"
+      ],
+      "recommended_mood": "Çok Katmanlı Ses Manzaraları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-18": {
+      "catalog": "LP-18",
+      "persona_title": "Gece Kuşu Müziksever",
+      "vibe_tag": "Karanlık & Çeşitli",
+      "summary": "Cuma geceleri saat 01:00'de zirve yapan bu dinleyici, gecenin karanlığını Linkin Park ve Slipknot ile karşılıyor. 38 oturumda neredeyse tamamen hafta içine odaklanıyor.",
+      "highlights": [
+        "Gece dinleme oranı yüzde 47.5 gibi yüksek bir seviyede",
+        "Cuma gecesi saat 01:00'de en yoğun an",
+        "Linkin Park yüzde 6.2 pay ile öne çıkıyor"
+      ],
+      "recommended_mood": "Geceyarısı Alternatif Frekansları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-19": {
+      "catalog": "LP-19",
+      "persona_title": "Cuma Günlük Küratörü",
+      "vibe_tag": "Hızlı & Akışkan",
+      "summary": "Cuma günleri saat 13:00'te DJ Haus ile hareketlenen bu dinleyici, tam 241 kısa oturum gerçekleştiriyor. Oturum başına sadece 1.7 parça ile son derece seri bir parça atlama alışkanlığı sergiliyor.",
+      "highlights": [
+        "241 oturum ile en yüksek seans sayısı",
+        "Oturum başına ortalama 1.7 parça ile hızlı geçişler",
+        "Cuma günü saat 13:00'te zirve yoğunluk"
+      ],
+      "recommended_mood": "Hızlı Elektronik Akışlar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-20": {
+      "catalog": "LP-20",
+      "persona_title": "Çarşamba Animasyon Tutkunu",
+      "vibe_tag": "Eğlenceli & Çocuksu",
+      "summary": "Çarşamba günleri saat 17:00'de canlanan bu profil, The Little Mouse Production ve Pinkfong gibi yapımlarla öne çıkıyor. 23 oturumda ortalama 17.4 parça ile neşeli bir ses dünyası kuruyor.",
+      "highlights": [
+        "Çarşamba günü saat 17:00'de zirve yapan seanslar",
+        "Oturum başına ortalama 17.4 parça dinleme",
+        "The Little Mouse Production yüzde 11.2 pay ile lider"
+      ],
+      "recommended_mood": "Neşeli Çocuk Masalları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-21": {
+      "catalog": "LP-21",
+      "persona_title": "Sadık Progressive Rock Tutkunu",
+      "vibe_tag": "Derin & Nostaljik",
+      "summary": "Salı günleri saat 15:00'te zirve yapan bu dinleyici, %46.2 oranındaki dev Pink Floyd payıyla progresif rock sularında yüzüyor. 56 oturumda toplam 400 çalmaya ulaşarak odaklı bir müzik deneyimi yaşıyor.",
+      "highlights": [
+        "Toplam 400 çalma içinde 37 farklı sanatçı yer alıyor.",
+        "Pink Floyd 185 çalma ile favori sanatçı konumunda.",
+        "Hafta sonu dinleme oranı sadece %1.8 seviyesinde."
+      ],
+      "recommended_mood": "Progresif Rock Klâsikleri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-22": {
+      "catalog": "LP-22",
+      "persona_title": "Gezgin Ses Kaşifi",
+      "vibe_tag": "Geniş & Keşifçi",
+      "summary": "Salı günleri saat 18:00'de en yüksek hareketliliğini gösteren dinleyici, 233 farklı sanatçı ile oldukça geniş bir yelpazeye sahip. 19 uzun soluklu oturumda ortalama 21.1 parça dinliyor.",
+      "highlights": [
+        "Dinlemelerin %58.2 gibi yüksek bir çeşitlilik oranı var.",
+        "En çok dinlenen sanatçı Kings of Leon ve Beirut oldu.",
+        "Medyan oturum süresi 58.0 dakika sürerek uzun dinlemelere işaret ediyor."
+      ],
+      "recommended_mood": "Çok Türlü Yolculuk",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-23": {
+      "catalog": "LP-23",
+      "persona_title": "Cuma Günü Keşifçisi",
+      "vibe_tag": "Alternatif & Akışkan",
+      "summary": "Cuma günleri saat 11:00'de zirve yapan dinleyici, 172 farklı sanatçı eşliğinde 44 oturum gerçekleştiriyor. Worldpeace DMT %11.5 pay ile en başta yer alıyor.",
+      "highlights": [
+        "Toplam 400 çalma ve %43.0 çeşitlilik oranı kaydedildi.",
+        "Gece dinleme oranı %24.0 seviyesinde seyrediyor.",
+        "Oturum başı ortalama parça sayısı 9.1 olarak ölçüldü."
+      ],
+      "recommended_mood": "Alternatif Gündüz Akışı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-24": {
+      "catalog": "LP-24",
+      "persona_title": "Gececi Ritim Sürati",
+      "vibe_tag": "Elektronik & Gece",
+      "summary": "Salı günleri saat 14:00'te ve %33.0 gece oranıyla öne çıkan bu profil, Prince liderliğinde 204 farklı sanatçı keşfediyor. 65 oturumla sık ve dinamik bir dinleme alışkanlığı sunuyor.",
+      "highlights": [
+        "Prince 48 çalma ile en çok tercih edilen sanatçı.",
+        "Çeşitlilik oranı %51.0 gibi dengeli bir seviyede.",
+        "Medyan oturum süresi 10.7 dakika olarak gerçekleşti."
+      ],
+      "recommended_mood": "Gece Yarısı Elektronik",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-25": {
+      "catalog": "LP-25",
+      "persona_title": "Hafta Sonu Melodisti",
+      "vibe_tag": "Huzurlu & Derin",
+      "summary": "Pazar günleri saat 17:00'de en aktif dönemini yaşayan dinleyici, %35.5 hafta sonu oranıyla hafta sonunun tadını çıkarıyor. Michael Kiwanuka %18.5 pay ile favori sanatçısı.",
+      "highlights": [
+        "Toplam 400 çalma içinde 99 farklı sanatçı bulunuyor.",
+        "Gece saatlerindeki dinleme oranı %33.2 olarak kaydedildi.",
+        "Medyan oturum süresi 29.0 dakika sürüyor."
+      ],
+      "recommended_mood": "Pazar Akşamı Melodileri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-26": {
+      "catalog": "LP-26",
+      "persona_title": "Ambient Ses Tasarımcısı",
+      "vibe_tag": "Ambient & Sakin",
+      "summary": "Çarşamba günleri saat 18:00'de zirve yapan bu ambient tutkunu, Röyksopp liderliğinde 55 farklı sanatçı dinliyor. 45 oturumda ortalama 37.6 dakikalık medyan seanslar yapıyor.",
+      "highlights": [
+        "Hâkim müzik türü ambient olarak dikkat çekiyor.",
+        "Röyksopp ve Carbon Based Lifeforms en üst sıralarda.",
+        "Çeşitlilik oranı %13.8 ile daha odaklı bir havada."
+      ],
+      "recommended_mood": "Ambient Ses Manzaraları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-27": {
+      "catalog": "LP-27",
+      "persona_title": "Pazar Sabahı Kaşifi",
+      "vibe_tag": "Eklektik & Sabah",
+      "summary": "Pazar günleri saat 07:00 gibi erken bir saatte zirve yapan dinleyici, %36.2 hafta sonu yoğunluğuna sahip. 198 farklı sanatçı ile oldukça zengin bir havada geziniyor.",
+      "highlights": [
+        "Gecelik dinleme oranı sadece %3.0 seviyesinde.",
+        "Oturum başı ortalama 6.9 parça dinleniyor.",
+        "Run The Jewels ve Diljit Dosanjh öne çıkanlar arasında."
+      ],
+      "recommended_mood": "Erken Pazar Harmanı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-28": {
+      "catalog": "LP-28",
+      "persona_title": "Gece Kuşu Müziksever",
+      "vibe_tag": "Gececi & Rock",
+      "summary": "Pazar günleri saat 04:00'te zirve yapan bu gece kuşu, zamanının %56.0'sını hafta sonuna yayıyor. Silence önderliğinde 151 farklı sanatçıyı kulaklığına taşıyor.",
+      "highlights": [
+        "Gece saatlerindeki dinleme oranı %43.2'ye ulaşıyor.",
+        "Toplam 50 oturum ve 400 çalma gerçekleştirildi.",
+        "Hâkim müzik türü rock olarak öne çıkıyor."
+      ],
+      "recommended_mood": "Gece Yarısı Rock",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-29": {
+      "catalog": "LP-29",
+      "persona_title": "Gececi Hip-Hop Tüketicisi",
+      "vibe_tag": "Modern & Dinamik",
+      "summary": "Pazartesi günleri saat 23:00'te doruğa ulaşan dinleyici, %49.8 gibi devasa bir gece oranına sahip. Kanye West %22.0 pay ile listenin mutlak hakimi konumunda.",
+      "highlights": [
+        "Toplam 400 çalma ve 66 oturum gerçekleştirildi.",
+        "Frank Ocean ve Lana Del Rey favori sanatçılar arasında.",
+        "Oturum başı ortalama parça sayısı 6.1 olarak ölçüldü."
+      ],
+      "recommended_mood": "Gece Ritmi ve Sokaklar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-30": {
+      "catalog": "LP-30",
+      "persona_title": "Şafak Vakti Metalci",
+      "vibe_tag": "Alternatif & Şafak",
+      "summary": "Cuma günleri saat 06:00'da zirve yapan bu dinleyici, %49.2 gece oranıyla sabahın ilk ışıklarına kadar müzik dinliyor. 217 farklı sanatçı ile geniş bir alternatif metal havuzunda yüzüyor.",
+      "highlights": [
+        "Tori Amos ve Busta Rhymes en çok çalınan isimler.",
+        "Medyan oturum süresi 43.4 dakika uzunluğunda.",
+        "Hâkim tür alternatif metal olarak belirlendi."
+      ],
+      "recommended_mood": "Şafak Vakti Alternatif",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-31": {
+      "catalog": "LP-31",
+      "persona_title": "Pazartesi Gündüz Ritimcisi",
+      "vibe_tag": "Dinamik & Odaklı",
+      "summary": "Pazartesi günleri saat 13:00'te zirve yapan dinleme alışkanlığında en büyük favorin 90 çalma ile The Pretty Reckless oldu. Oturum başına ortalama 19 parça dinleyerek rap türünde dengeli bir akış yakaladın.",
+      "highlights": [
+        "Pazartesi saat 13:00 zirve dinleme saatin oldu.",
+        "The Pretty Reckless toplam 400 çalmanın %22.5'ini oluşturdu.",
+        "Oturum başına ortalama 19.0 parça dinledin."
+      ],
+      "recommended_mood": "Gündüz Odaklı Rap Akışı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-32": {
+      "catalog": "LP-32",
+      "persona_title": "Çarşamba Çeşitlilik Kaşifi",
+      "vibe_tag": "Zengin & Değişken",
+      "summary": "Hafta içi çarşamba günleri saat 12:00'de yoğunlaşan oturumlarında Nine Inch Nails öne çıktı. Tam 62 kısa oturumla alternatif müzik evreninde geniş bir çeşitlilik sergiledin.",
+      "highlights": [
+        "Çarşamba günleri saat 12:00'de zirve yaptın.",
+        "116 farklı sanatçı ile yüksek çeşitlilik oranı yakaladın.",
+        "Kısa ve hızlı 62 oturum gerçekleştirdin."
+      ],
+      "recommended_mood": "Alternatif Çarşamba Koleksiyonu",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-33": {
+      "catalog": "LP-33",
+      "persona_title": "Hafta Sonu Elektronik Gezgini",
+      "vibe_tag": "Melodik & Akışkan",
+      "summary": "Pazartesi günleri saat 17:00'de başlayan ve hafta sonuna yayılan dinlemelerinde Christian Löffler başrolü aldı. Toplam çalma listelerinde %31.2 payla sanatçının melodilerine sadık kaldın.",
+      "highlights": [
+        "Christian Löffler 125 çalma ile favorin oldu.",
+        "Zamanının %38.2'sini hafta sonu oturumlarına harcadın.",
+        "Pazartesi saat 17:00 en yoğun saatindi."
+      ],
+      "recommended_mood": "Hafta Sonu Melodileri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-34": {
+      "catalog": "LP-34",
+      "persona_title": "Gece Kuşu New Wave",
+      "vibe_tag": "Derin & Nostaljik",
+      "summary": "Pazar geceleri saat 22:00'de hız kazanan dinleme maratonunda Röyksopp favori sanatçın oldu. New wave tınılarıyla şekillenen gecelerde uzun soluklu oturumlar tercih ettin.",
+      "highlights": [
+        "Pazar günleri saat 22:00 zirve saatin oldu.",
+        "Röyksopp 85 çalma ile ilk sırada yer aldı.",
+        "Gece dinlemeleri toplamın %32.0'sini oluşturdu."
+      ],
+      "recommended_mood": "Geceyarısı New Wave Esintisi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-35": {
+      "catalog": "LP-35",
+      "persona_title": "Öğle Vakti Oyun Tınısı",
+      "vibe_tag": "Odaklı & Tekrarlı",
+      "summary": "Pazartesi saat 12:00 civarında Kazumi Totaka, Manaka Tominaga & Shiho Fujii ile yoğun bir mesai harcadın. Oturum başına 19 parça dinleyerek oldukça odaklanmış bir profil çizdin.",
+      "highlights": [
+        "Kazumi Totaka ve ekibi %43.2 pay aldı.",
+        "Pazartesi günleri saat 12:00'de doruğa ulaştın.",
+        "Oturum başına ortalama 19.0 parça tükettin."
+      ],
+      "recommended_mood": "Öğle Molası Melodileri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-36": {
+      "catalog": "LP-36",
+      "persona_title": "Geceyarısı Ambient Seyyahı",
+      "vibe_tag": "Karanlık & Sakin",
+      "summary": "Pazar gecesi saat 00:00'de zirve yapan elektronik yolculuğunda BT ve Susumu Yokota rehberlik etti. Zamanının yarıdan fazlasını gece saatlerindeki derin oturumlara ayırdın.",
+      "highlights": [
+        "Gece dinleme oranı %55.5 gibi yüksek bir seviyede.",
+        "BT 145 çalma ile en çok dinlenen sanatçın oldu.",
+        "Pazar günleri ve gece yarısı doruğa ulaştın."
+      ],
+      "recommended_mood": "Derin Gece Ambient Seçkisi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-37": {
+      "catalog": "LP-37",
+      "persona_title": "Perşembe Akşamı Yolcusu",
+      "vibe_tag": "Dinamik & Dağılmış",
+      "summary": "Perşembe günleri saat 18:00'de Christian Löffler eşliğinde kısa ve sık oturumlar gerçekleştirdin. 141 farklı oturumla müziği gün içine parça parça yaydın.",
+      "highlights": [
+        "Toplam 141 adet kısa oturum kaydettin.",
+        "Perşembe günleri saat 18:00'de zirve yaptın.",
+        "Christian Löffler 129 çalma ile zirvedeydi."
+      ],
+      "recommended_mood": "Hızlı Akış Perşembe",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-38": {
+      "catalog": "LP-38",
+      "persona_title": "Gece Yarısı Ambient Filozofu",
+      "vibe_tag": "Uçsuz bucaksız & Derin",
+      "summary": "Cuma gecesi saat 01:00'de Carbon Based Lifeforms ile başlayan devasa oturumların ortalama 143 dakika sürdü. Ambient janrında saatler süren dev seanslara imza attın.",
+      "highlights": [
+        "Medyan oturum süresi 143.6 dakika ile çok uzundu.",
+        "Cuma gecesi saat 01:00'de en aktif anındaydın.",
+        "Carbon Based Lifeforms 82 çalma ile favorindi."
+      ],
+      "recommended_mood": "Kozmik Gece Yolculuğu",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-39": {
+      "catalog": "LP-39",
+      "persona_title": "Pazar Gecesi Alternatifi",
+      "vibe_tag": "Gizemli & Akıcı",
+      "summary": "Pazar günleri saat 23:00'te Volor Flex eşliğinde geceye yumuşak bir geçiş yaptın. Alternatif müzik odaklı oturumların ortalama 76 dakika sürdü.",
+      "highlights": [
+        "Pazar günleri saat 23:00 zirve saatin oldu.",
+        "Volor Flex 71 çalma ile en çok dinlenen oldu.",
+        "Gece dinlemeleri toplamın %29.8'ini kapsadı."
+      ],
+      "recommended_mood": "Hafta Kapanışı Alternatifi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-40": {
+      "catalog": "LP-40",
+      "persona_title": "Salı Öğle Progresifi",
+      "vibe_tag": "Dengeli & Teknik",
+      "summary": "Salı günleri saat 12:00'de Kangding Ray ile progressive rock dünyasında odaklı kısa molalar verdin. Toplam 91 oturumla düzenli ve ritmik bir dinleme alışkanlığı sergiledin.",
+      "highlights": [
+        "Salı günleri saat 12:00'de zirveye ulaştın.",
+        "Kangding Ray 99 çalma ile lider sanatçındı.",
+        "Toplam 91 adet kısa ve öz oturum yaptın."
+      ],
+      "recommended_mood": "Öğle Vakti Progresif Akış",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-41": {
+      "catalog": "LP-41",
+      "persona_title": "Geceyarısı Progresif Kaşifi",
+      "vibe_tag": "Derin & Sadık",
+      "summary": "Çarşamba geceleri saat 00:00'da zirve yapan dinlemelerin %49.5'ini Carbon Based Lifeforms oluşturuyor. 47 oturumda toplam 400 çalmaya ulaşan bu sadık dinleyici profili, progressive rock türüne odaklanıyor.",
+      "highlights": [
+        "Çarşamba geceleri saat 00:00'da zirve yapan dinleme alışkanlığı",
+        "Carbon Based Lifeforms sanatçısına ait 198 yüksek çalma sayısı",
+        "Toplam 47 oturumda ortalama 8.5 parça dinleme yoğunluğu"
+      ],
+      "recommended_mood": "Geceyarısı Progresif Derinlikler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-42": {
+      "catalog": "LP-42",
+      "persona_title": "Haftasonu Elektronik Gezgini",
+      "vibe_tag": "Hafif & Çeşitli",
+      "summary": "Pazar günleri saat 19:00 civarında hareketlenen müzik yolculuğunda 131 farklı sanatçı keşfedilmiş. Aaron F. Bianchi Jupiter liderliğindeki 400 toplam çalma, haftasonu odaklı esnek bir oturum düzeni sunuyor.",
+      "highlights": [
+        "Pazar günlerine yayılan %59.8 oranında yoğun haftasonu dinlemesi",
+        "131 farklı benzersiz sanatçı ile yüksek çeşitlilik oranı",
+        "Oturum başı ortalama 12.9 parça ile uzun dinleme seansları"
+      ],
+      "recommended_mood": "Pazar Akşamı Elektronik Frekanslar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-43": {
+      "catalog": "LP-43",
+      "persona_title": "Alternatif Cumartesi Müdavimi",
+      "vibe_tag": "Dengeli & Alternatif",
+      "summary": "Cumartesi günleri saat 18:00'de zirveye ulaşan alternatif ritimler Carbon Based Lifeforms ile taçlanıyor. 39 oturum boyunca toplam 400 çalma ve 55 benzersiz sanatçı dengeli bir profil çiziyor.",
+      "highlights": [
+        "Cumartesi saat 18:00'de gözlenen net dinleme zirvesi",
+        "Carbon Based Lifeforms önderliğinde 64 adet lider sanatçı çalması",
+        "39 toplam oturumda ortalama 10.3 parça gezinme ritmi"
+      ],
+      "recommended_mood": "Cumartesi Alternatif Tınıları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-44": {
+      "catalog": "LP-44",
+      "persona_title": "Gececi Ambient Kaşifi",
+      "vibe_tag": "Karanlık & Keşifçi",
+      "summary": "Pazartesi geceleri saat 02:00'de canlanan bu ambient dünyada %55.6 gibi rekor bir çeşitlilik oranı bulunuyor. 26 oturumda 150 farklı sanatçıya yer verilirken hiçbir sanatçı ağırlıklı olarak öne çıkmıyor.",
+      "highlights": [
+        "Pazartesi gecesi saat 02:00'de %46.7'ye ulaşan gece oranı",
+        "150 benzersiz sanatçı ile en yüksek keşif çeşitliliği",
+        "Oturum başına düşen 7.7 dakikalık kısa ve öz medyan süre"
+      ],
+      "recommended_mood": "Geceyarısı Ambient Seyahatleri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-45": {
+      "catalog": "LP-45",
+      "persona_title": "Çarşamba Gündüz Tasarımcısı",
+      "vibe_tag": "Geniş & Serbest",
+      "summary": "Çarşamba günleri saat 16:00'da en aktif dönemini yaşayan dinleyici, 222 farklı sanatçı keşfetmiş durumda. Modüle One önderliğindeki alternatif akış, 35 oturumda geniş bir yelpazeye yayılıyor.",
+      "highlights": [
+        "222 benzersiz sanatçı ile %57.2'lik devasa çeşitlilik oranı",
+        "Çarşamba saat 16:00'da gün ortası dinleme zirvesi",
+        "35 oturum boyunca istikrarlı 11.1 ortalama parça yoğunluğu"
+      ],
+      "recommended_mood": "Çarşamba Gündüz Akışları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-46": {
+      "catalog": "LP-46",
+      "persona_title": "Pazartesi Odaklı Küratör",
+      "vibe_tag": "Uzun & Derin",
+      "summary": "Pazartesi günleri saat 14:00'de zirve yapan bu alternatif akışta Tonic Walter 78 çalma ile öne çıkıyor. 25 oturumda ortalama 16 parça dinlenerek uzun soluklu seanslar oluşturuluyor.",
+      "highlights": [
+        "Oturum başına 16.0 parça ile en yüksek parça ortalaması",
+        "Tonic Walter merkezli %19.5'lik güçlü sanatçı payı",
+        "Pazartesi saat 14:00'de yakalanan net gündüz zirvesi"
+      ],
+      "recommended_mood": "Gündüz Odaklı Uzun Maratonlar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-47": {
+      "catalog": "LP-47",
+      "persona_title": "Salı Akşamı Epikeri",
+      "vibe_tag": "Destansı & Sakin",
+      "summary": "Salı günleri saat 18:00'de başlayan müzik yolculuğunun %35.8'ini Jeremy Soule oluşturuyor. 30 oturumda 51.5 dakikalık medyan oturum süresiyle son derece odaklanmış bir ambient deneyimi sunuluyor.",
+      "highlights": [
+        "51.5 dakika ile en uzun medyan oturum süresi",
+        "Jeremy Soule tarafından gerçekleştirilen 143 yüksek çalma",
+        "Salı günleri saat 18:00'de kararlı iş çıkışı zirvesi"
+      ],
+      "recommended_mood": "Salı Akşamı Epik Atmosferler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-48": {
+      "catalog": "LP-48",
+      "persona_title": "Perşembe Post-Rock Maratoncusu",
+      "vibe_tag": "Hızlı & Yoğun",
+      "summary": "Perşembe günleri saat 19:00'de hareketlenen post-rock seansları kısa ve sık oturumlarla şekilleniyor. 88 toplam oturumda ortalama 4.5 parça dinlenerek Muse ve The Smiths önderliğinde hızlı gezintiler yapılıyor.",
+      "highlights": [
+        "88 oturum ile en yüksek toplam oturum sayısı",
+        "Oturum başı 4.5 parça ile hızlı ve dinamik geçişler",
+        "Perşembe saat 19:00'de oluşan belirgin akşam zirvesi"
+      ],
+      "recommended_mood": "Perşembe Post-Rock Maratonu",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-49": {
+      "catalog": "LP-49",
+      "persona_title": "Şafak Vakti Ambient Yolcusu",
+      "vibe_tag": "Sabahçı & Ferah",
+      "summary": "Cumartesi günleri şafak vakti saat 06:00'da doruğa ulaşan dinlemeler haftasonu ile harmanlanıyor. Holland Patent Public Library favorisiyle 38 oturumda toplam 397 çalmaya ulaşıyor.",
+      "highlights": [
+        "Sabah saat 06:00'da günün ilk ışıklarıyla gelen zirve",
+        "Haftasonuna denk gelen %46.6 oranında dinleme yoğunluğu",
+        "37.0 gibi yüksek bir gece/şafak zamanı dinleme oranı"
+      ],
+      "recommended_mood": "Şafak Vakti Alternatif Esintiler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-50": {
+      "catalog": "LP-50",
+      "persona_title": "Gece Kuşu Post-Rock Kaşifi",
+      "vibe_tag": "Sınırsız & Eklektik",
+      "summary": "Cumartesi gecesi saat 03:00'te canlanan bu zengin profilde tam 256 farklı sanatçı yer alıyor. 400 çalmanın %64 gibi inanılmaz bir çeşitlilik oranıyla dağıldığı ekstrem bir müzikal keşif alanı sunuyor.",
+      "highlights": [
+        "256 benzersiz sanatçı ile sistemdeki en yüksek çeşitlilik",
+        "Cumartesi saat 03:00'te doruğa ulaşan gece kuşu seansı",
+        "Düşük sanatçı payı dağılımıyla tamamen eklektik bir akış"
+      ],
+      "recommended_mood": "Geceyarısı Post-Rock Çeşitliliği",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-51": {
+      "catalog": "LP-51",
+      "persona_title": "Sadık Progressive Rock Tutkunu",
+      "vibe_tag": "Güçlü & Kararlı",
+      "summary": "Salı günleri saat 09:00'da zirve yapan dinleme alışkanlıklarında favori sanatçı Rammstein öne çıkıyor. Toplam 60 oturumda ortalama 6.7 parça dinleyerek istikrarlı bir akış yakalıyor.",
+      "highlights": [
+        "Salı günleri saat 09:00'da belirgin dinleme zirvesi",
+        "Toplam 400 çalma içinde Rammstein %17.0 paya sahip",
+        "60 oturum boyunca ortalama 6.7 parça tüketimi"
+      ],
+      "recommended_mood": "Endüstriyel Riff Fırtınası",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-52": {
+      "catalog": "LP-52",
+      "persona_title": "Hafta Sonu Keşif Kaşifi",
+      "vibe_tag": "Eklektik & Özgür",
+      "summary": "Pazar günleri saat 09:00 zirvesiyle dikkat çeken bu profil, %50.5 çeşitlilik oranıyla geniş bir yelpazeye sahip. Gunship öncülüğündeki alternatif sesler 30 oturum boyunca hafta sonuna yayılıyor.",
+      "highlights": [
+        "Dinlemelerin %36.8 gibi büyük bir kısmı hafta sonu gerçekleşiyor",
+        "202 farklı sanatçı ile %50.5 oranında yüksek çeşitlilik",
+        "Oturum başına 13.3 parça ile uzun soluklu dinlemeler"
+      ],
+      "recommended_mood": "Synthwave ve Alternatif Yolculuk",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-53": {
+      "catalog": "LP-53",
+      "persona_title": "Pazartesi Odaklı KMFDM Fanı",
+      "vibe_tag": "Yoğun & Kararlı",
+      "summary": "Pazartesi günleri saat 15:00'te zirve yapan bu profil, 49 oturumda toplam 400 çalmaya ulaşıyor. KMFDM %29.0 oranındaki dev payıyla favori sanatçı konumunda.",
+      "highlights": [
+        "KMFDM toplam çalmalarda %29.0 paya sahip",
+        "Pazartesi günleri saat 15:00'te net bir yoğunluk var",
+        "54 benzersiz sanatçı ile odaklanmış müzik tercihi"
+      ],
+      "recommended_mood": "Endüstriyel Alternatif Patlama",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-54": {
+      "catalog": "LP-54",
+      "persona_title": "Gece Kuşu Ambient Dinleyicisi",
+      "vibe_tag": "Sakin & Derin",
+      "summary": "Salı günleri saat 22:00'de zirve yapan bu gece profili, dinlemelerin %37.7'sini geceleri gerçekleştiriyor. Glass Animals %23.3 payla öne çıkarken ortalama oturum süresi 36.6 dakika.",
+      "highlights": [
+        "Dinlemelerin %37.7'si gece saatlerinde yapılıyor",
+        "Glass Animals 52 çalma ve %23.3 payla zirvede",
+        "36.6 dakikalık medyan oturum süresiyle uzun seanslar"
+      ],
+      "recommended_mood": "Ambient Gece Yolculuğu",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-55": {
+      "catalog": "LP-55",
+      "persona_title": "Gündüz VOWWS Tutkunu",
+      "vibe_tag": "Ritmik & Alternatif",
+      "summary": "Pazartesi günleri saat 16:00'de zirve yapan dinleme alışkanlıkları 63 oturum üzerine kurulmuş. VOWWS %20.2 payla ilk sırada yer alarak müzik akışını sürüklüyor.",
+      "highlights": [
+        "Pazartesi saat 16:00'da belirgin bir dinleme zirvesi",
+        "VOWWS 81 çalma ve %20.2 oranla en çok dinlenen sanatçı",
+        "63 oturumda toplam 400 çalma gerçekleştirilmiş"
+      ],
+      "recommended_mood": "Alternatif Gündüz Akışı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-56": {
+      "catalog": "LP-56",
+      "persona_title": "Gece Yarısı Elektronik Gezgini",
+      "vibe_tag": "Ambient & Karanlık",
+      "summary": "Cuma günleri saat 00:00'de doruğa ulaşan dinlemelerin %44.8'i gece gerçekleşiyor. bvdub önderliğindeki elektronik sesler 34 oturumda derin bir atmosfer yaratıyor.",
+      "highlights": [
+        "Dinlemelerin %44.8 oranı tam gece saatlerinde yapılıyor",
+        "bvdub %14.5 pay ve 58 çalma ile favori sanatçı",
+        "150 benzersiz sanatçı ile zengin bir elektronik arşiv"
+      ],
+      "recommended_mood": "Gece Yarısı Elektronik Tınılar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-57": {
+      "catalog": "LP-57",
+      "persona_title": "Akşamüstü Kraftwerk Meraklısı",
+      "vibe_tag": "Dinamik & Üretken",
+      "summary": "Salı günleri saat 19:00'de zirve yapan 96 oturumluk dinamik bir akış sunuyor. Kraftwerk %11.8 payla öne çıkarken kısa ve sık seanslar tercih ediliyor.",
+      "highlights": [
+        "Toplam 96 oturumla en aktif seans sayılarından biri",
+        "Kraftwerk 47 çalma ile %11.8 paya sahip",
+        "Oturum başına ortalama 4.2 kısa parça tüketimi"
+      ],
+      "recommended_mood": "Elektronik Akşamüstü Frekansları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-58": {
+      "catalog": "LP-58",
+      "persona_title": "Hafta Sonu Progressive Kaşifi",
+      "vibe_tag": "Hafta Sonu & Özgür",
+      "summary": "Cumartesi günleri saat 19:00'de zirve yapan bu profil, zamanın %57.5'ini hafta sonuna yayıyor. Dinlemelerin %43.0'ü geceleri gerçekleşirken Saigon Soul Revival ilk sırada.",
+      "highlights": [
+        "Hafta sonu dinleme oranı %57.5 gibi yüksek bir seviyede",
+        "Geceleri %43.0 oranında yoğun müzik tüketimi",
+        "143 farklı sanatçı ile geniş bir müzikal yelpaze"
+      ],
+      "recommended_mood": "Hafta Sonu Progressive Karması",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-59": {
+      "catalog": "LP-59",
+      "persona_title": "Hafta Sonu Blues Yolcusu",
+      "vibe_tag": "Melankolik & Geniş",
+      "summary": "Cumartesi günleri saat 19:00'de zirve yapan bu blues odaklı profilin %56.9'u hafta sonuna denk geliyor. Joshua Burnside önderliğinde 26 uzun oturumla derinleşiyor.",
+      "highlights": [
+        "Oturum başına 14.3 parça ile uzun dinleme seansları",
+        "183 benzersiz sanatçı ile %49.3 yüksek çeşitlilik",
+        "Cumartesi saat 19:00'de belirgin bir kullanım zirvesi"
+      ],
+      "recommended_mood": "Blues ve Alternatif Akşamlar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-60": {
+      "catalog": "LP-60",
+      "persona_title": "Şafak Vakti Alternatif Dinleyicisi",
+      "vibe_tag": "Erken & Farklı",
+      "summary": "Salı günleri saat 05:00 gibi çok erken bir saatte zirve yapan şaşırtıcı bir profil. Alex Christoforou %16.9 payla öne çıkarken 67 oturumda kısa seanslar tercih ediliyor.",
+      "highlights": [
+        "Salı günleri saat 05:00'te sıra dışı bir dinleme zirvesi",
+        "Alex Christoforou 62 çalma ile ilk sırada yer alıyor",
+        "67 oturumda ortalama 5.5 parça ile kısa seanslar"
+      ],
+      "recommended_mood": "Şafak Vakti Alternatif Sesler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-61": {
+      "catalog": "LP-61",
+      "persona_title": "Geceyarısı Riff Kaşifi",
+      "vibe_tag": "Derin & Odaklı",
+      "summary": "Hafta içi saat 20:00'de zirve yapan dinlemelerinde Emancipator öne çıkıyor. Çarşamba günleri yoğunlaşan oturum alışkanlığıyla dikkat çekiyor.",
+      "highlights": [
+        "Çarşamba günleri ortalama 80 parça içeren uzun oturumlar yapılıyor.",
+        "Toplam dinlemelerin %38.5 kadarı gece saatlerinde gerçekleşiyor.",
+        "181 farklı sanatçı ile keşif oranı %45.2 seviyesinde."
+      ],
+      "recommended_mood": "Alternatif Gece Yolculuğu",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-62": {
+      "catalog": "LP-62",
+      "persona_title": "Gündüz Melodisi Avcısı",
+      "vibe_tag": "Sakin & Akışkan",
+      "summary": "Saat 10:00 sularında Honeyglaze ile güne başlayan dinleyici, Çarşamba günlerini tercih ediyor. Dengeli oturumlarıyla dikkat çekiyor.",
+      "highlights": [
+        "Favori sanatçı payı %12.5 ile Honeyglaze liderliğinde.",
+        "Toplam 17 oturumda ortalama 23.5 parça dinleniyor.",
+        "Dinlemelerin %33.8 kadarı gece saatlerinde yapılıyor."
+      ],
+      "recommended_mood": "Sabah Akustik Seçkisi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-63": {
+      "catalog": "LP-63",
+      "persona_title": "Gece Kuşu Dinleyici",
+      "vibe_tag": "Karanlık & Pulsar",
+      "summary": "Cumartesi akşamı saat 23:00 zirvesinde Shubh dinlemeleri öne çıkıyor. Kısa ve sık oturumlarla geceyi karşılıyor.",
+      "highlights": [
+        "Gece dinleme oranı %58.2 gibi oldukça yüksek bir seviyede.",
+        "Toplam 46 oturumda ortalama 8.7 parça tüketiliyor.",
+        "Hafta sonu payı %37.5 oranında seyrediyor."
+      ],
+      "recommended_mood": "Gece Yarısı Ritmi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-64": {
+      "catalog": "LP-64",
+      "persona_title": "Analog Ritim Meraklısı",
+      "vibe_tag": "Retro & Mekanik",
+      "summary": "Cuma akşamı saat 20:00'de Richard Houghten ile başlayan yolculuk elektronik tınılarla şekilleniyor. Oturumlar hafta sonuna doğru yayılıyor.",
+      "highlights": [
+        "Richard Houghten %25.5 gibi yüksek bir paya sahip.",
+        "Hafta sonu dinleme oranı %37.5 olarak kaydedildi.",
+        "Toplam 38 oturumda ortalama 10.5 parça çalınıyor."
+      ],
+      "recommended_mood": "Elektronik Nostalji Kuşağı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-65": {
+      "catalog": "LP-65",
+      "persona_title": "Ambient Ses Tasarımcısı",
+      "vibe_tag": "Minimal & Ferah",
+      "summary": "Çarşamba akşamı saat 20:00'de 1000 Eyes ile derinleşen sakin bir ses havuzu sunuyor. Sık ama kısa oturumları tercih ediyor.",
+      "highlights": [
+        "Toplam 84 oturumla en çok seans yapan profillerden biri.",
+        "Oturum başına ortalama 4.8 parça dinleniyor.",
+        "Çeşitlilik oranı %30.5 seviyesinde dengeleniyor."
+      ],
+      "recommended_mood": "Ambient Zihin Odak",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-66": {
+      "catalog": "LP-66",
+      "persona_title": "Koleksiyoner Ruhu Taşyan",
+      "vibe_tag": "Eklektik & Zengin",
+      "summary": "Pazartesi saat 17:00'de Tipper ile açılan geniş katalog Tipper ve Abul Mogard etrafında şekilleniyor. Yüksek çeşitlilik sunuyor.",
+      "highlights": [
+        "250 farklı sanatçı ile %62.5 rekor çeşitlilik oranı var.",
+        "Toplam 38 oturumda orta uzunlukta seanslar yapılıyor.",
+        "Dinlemelerin %25.2 kadarı gece saatlerinde gerçekleşiyor."
+      ],
+      "recommended_mood": "Sinematik Ses Manzaraları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-67": {
+      "catalog": "LP-67",
+      "persona_title": "Funk ve Caz Gezgini",
+      "vibe_tag": "Hareketli & Canlı",
+      "summary": "Cuma saat 19:00'de The Future Sound Of London ile başlayan tempo hafta sonuna yayılıyor. Çok geniş bir sanatçı yelpazesine sahip.",
+      "highlights": [
+        "259 farklı sanatçı ile %64.8 en yüksek çeşitlilik oranı.",
+        "Toplam 66 oturum ile aktif bir dinleme alışkanlığı var.",
+        "Hafta sonu dinleme oranı %31.5 seviyesinde."
+      ],
+      "recommended_mood": "Funk & Soul Harmanı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-68": {
+      "catalog": "LP-68",
+      "persona_title": "Progresif Yolculuk Rehberi",
+      "vibe_tag": "Derin & Akademik",
+      "summary": "Pazartesi saat 19:00'de Jordi Savall ile klasik ve progresif ezgilere dalıyor. Uzun soluklu oturumları tercih ediyor.",
+      "highlights": [
+        "Oturum başına ortalama 16.7 parça dinleniyor.",
+        "182 farklı sanatçı ile %45.5 çeşitlilik sunuyor.",
+        "Gece dinleme oranı %29.2 seviyesinde seyrediyor."
+      ],
+      "recommended_mood": "Zamansız Klasikler ve Ezgiler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-69": {
+      "catalog": "LP-69",
+      "persona_title": "Korn Tutkunu Metalci",
+      "vibe_tag": "Sert & Agresif",
+      "summary": "Gece saat 03:00'te Korn ağırlıklı çalma listeleriyle uyanık kalan yüksek sadakatli bir dinleyici. Sanatçı odağı son derece net.",
+      "highlights": [
+        "Korn tek başına %51.0 gibi devasa bir dinlenme payına sahip.",
+        "Gece saatlerinde dinleme oranı %51.5 ile yarı yarıya.",
+        "83 farklı sanatçı ile düşük çeşitlilik, yüksek odak sunuyor."
+      ],
+      "recommended_mood": "Geceyarısı Metal Fırtınası",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-70": {
+      "catalog": "LP-70",
+      "persona_title": "Sinematik Melodi Kaşifi",
+      "vibe_tag": "Epik & Geniş",
+      "summary": "Çarşamba saat 19:00'de Pritam ve Hans Zimmer gibi isimlerle zenginleşen dinamik bir rock ve film müziği seçkisi sunuyor.",
+      "highlights": [
+        "Pritam %12.5 payla en çok dinlenen sanatçı konumunda.",
+        "Gündüz saatleri baskın olup gece dinlemesi sadece %4.2.",
+        "29 oturumda ortalama 13.8 parça tüketiliyor."
+      ],
+      "recommended_mood": "Sinematik Dünya Müzikleri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-71": {
+      "catalog": "LP-71",
+      "persona_title": "Huzurlu Kafe Sakini",
+      "vibe_tag": "Akustik & Akışkan",
+      "summary": "Çarşamba günleri saat 17:00 zirvesini yakalayan dinleyici, blues rock türündeki yolculuğunda en çok Cafe Music BGM channel dinlemeyi seçmiş. Toplam 31 oturumda ortalama 12.9 parça çalınmış.",
+      "highlights": [
+        "Çarşamba günleri saat 17:00 civarında zirveye ulaşan dinleme alışkanlığı",
+        "Toplam 400 çalma içinde 197 farklı benzersiz sanatçı tercihi",
+        "Cafe Music BGM channel sanatçısına ait 58 çalma ile liderlik"
+      ],
+      "recommended_mood": "Kafe Arka Planı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-72": {
+      "catalog": "LP-72",
+      "persona_title": "Hafta Sonu Rockçısı",
+      "vibe_tag": "Enerjik & Çeşitli",
+      "summary": "Cumartesi akşamüstü saat 18:00'de müziğe doyan bu profil, blues rock janrında Acid Drinkers ile açılışı yapıyor. Yüksek çeşitlilik oranıyla hafta sonunu hareketli geçiriyor.",
+      "highlights": [
+        "Cumartesi günleri saat 18:00'de görülen net dinleme zirvesi",
+        "Yüzde 64.5 oranında yüksek bir benzersiz sanatçı çeşitliliği",
+        "Acid Drinkers liderliğinde toplam 39 farklı müzik oturumu"
+      ],
+      "recommended_mood": "Sert Ritimler Kuşağı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-73": {
+      "catalog": "LP-73",
+      "persona_title": "Geceyarısı Caz Vokalisti",
+      "vibe_tag": "Gece & Caz",
+      "summary": "Çarşamba gecesi saat 01:00'de canlanan bu ruh, yüzde 79.2 gece oranıyla Sade eşliğinde sessizliğe bürünüyor. 62 oturum boyunca klasik rock esintileri taşıyor.",
+      "highlights": [
+        "Çarşamba gecesi saat 01:00'de doruğa çıkan dinleme saati",
+        "Yüzde 79.2 gibi çok yüksek bir gece dinleme oranı",
+        "Sade odaklı toplam 35 çalmalık derin bir bağ"
+      ],
+      "recommended_mood": "Gece Yarısı Melodileri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-74": {
+      "catalog": "LP-74",
+      "persona_title": "Televizyon ve Nostalji Avcısı",
+      "vibe_tag": "Nostaljik & Odaklı",
+      "summary": "Salı günleri saat 18:00'de konsantre olan bu dinleyici, The Simpsons ile klasik rock dünyasında başı çekiyor. Düşük hafta sonu katılımıyla hafta içi odaklı ilerliyor.",
+      "highlights": [
+        "Salı günü saat 18:00 sularında belirginleşen zirve saat",
+        "The Simpsons kaynaklı 50 çalma ile en tepe nokta",
+        "Yüzde 30.8 oranında daha dar ve odaklı bir sanatçı havuzu"
+      ],
+      "recommended_mood": "Ekran Arkası Klasikler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-75": {
+      "catalog": "LP-75",
+      "persona_title": "Uzun Soluklu Elektronikçi",
+      "vibe_tag": "Elektronik & Derin",
+      "summary": "Pazartesi saat 16:00'da Infected Mushroom ile ritmi yakalayan bu profil, medyan oturum süresini 41.4 dakikaya çıkarıyor. Elektronik altyapıda geniş bir keşif alanı sunuyor.",
+      "highlights": [
+        "Pazartesi günleri saat 16:00'da başlayan müzikal hareketlilik",
+        "41.4 dakikalık uzun medyan oturum süresi ortalaması",
+        "Infected Mushroom önderliğinde 240 farklı benzersiz sanatçı"
+      ],
+      "recommended_mood": "Elektronik Yolculuklar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-76": {
+      "catalog": "LP-76",
+      "persona_title": "Şafak Vakti Ambient Gezgini",
+      "vibe_tag": "Ambient & Derin",
+      "summary": "Pazar sabaha karşı saat 04:00'te Aesop Rock & Blockhead ile uyanık kalan bu dinleyici, ambient janrında sessizliği kucaklıyor. Yarı yarıya gece ve hafta sonu dengesi kuruyor.",
+      "highlights": [
+        "Pazar günü saat 04:00'te yaşanan ilginç dinleme zirvesi",
+        "Yüzde 51.2 oranında gece saatlerine yoğunlaşan oturumlar",
+        "257 benzersiz sanatçı ile geniş bir keşif yelpazesi"
+      ],
+      "recommended_mood": "Şafak Ötesi Sesler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-77": {
+      "catalog": "LP-77",
+      "persona_title": "Kore Pop Gece Kuşu",
+      "vibe_tag": "Renkli & Dinamik",
+      "summary": "Perşembe saat 17:00'de TWICE ile coşan bu dinleyici, klasik rock çatı altında kore pop ve nostaljiyi harmanlıyor. Geceleri yüzde 44.0 oranında aktif kalmayı başarıyor.",
+      "highlights": [
+        "Perşembe günleri saat 17:00'de en yüksek dinleme yoğunluğu",
+        "TWICE sanatçısına ait 39 çalmalık güçlü bir liderlik",
+        "Yüzde 44.0 oranında dikkat çeken gece dinleme payı"
+      ],
+      "recommended_mood": "Asya Pop Rüzgarı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-78": {
+      "catalog": "LP-78",
+      "persona_title": "Alternatif Meditasyon Rehberi",
+      "vibe_tag": "Alternatif & Sakin",
+      "summary": "Çarşamba saat 23:00'te Zymosis ile zihni dinlendiren dinleyici, kısa ve sık seanslarla alternatif bir rutin kurmuş. Geceleri yüzde 44.5 oranıyla huzurlu bir kapanış yapıyor.",
+      "highlights": [
+        "Çarşamba günleri saat 23:00'te geceye geçiş zirvesi",
+        "Toplam 71 oturumda ortalama 5.6 parça içeren kısa seanslar",
+        "Zymosis önderliğinde 40 çalmalık odaklanmış bir akış"
+      ],
+      "recommended_mood": "Zihinsel Arınma Seansı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-79": {
+      "catalog": "LP-79",
+      "persona_title": "Minimalist Frekans Ustası",
+      "vibe_tag": "Minimal & Kozmik",
+      "summary": "Salı geceyarısı saat 00:00'de Jonathan Goldman ile transa geçen bu az ve öz dinleyici, sadece 13 benzersiz sanatçı barındırıyor. Yüzde 66.9 gece oranıyla mistik bir evren yaratıyor.",
+      "highlights": [
+        "Salı geceyarısı saat 00:00'de ulaşılan mutlak dinleme zirvesi",
+        "Yalnızca 154 toplam çalma ve 13 benzersiz sanatçı",
+        "Jonathan Goldman ve Vangelis ikilisiyle derin frekanslar"
+      ],
+      "recommended_mood": "Kozmik Frekanslar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-80": {
+      "catalog": "LP-80",
+      "persona_title": "Psikedelik Maraton Koşucusu",
+      "vibe_tag": "Psikedelik & Yoğun",
+      "summary": "Çarşamba saat 19:00'de Daft Punk ile uzun soluklu maratonlara başlayan dinleyici, 64.0 dakikalık devasa oturumlar yapıyor. Psikedelik rock tabanında nadir ama devasa seanslar yürütüyor.",
+      "highlights": [
+        "Çarşamba günleri saat 19:00 civarında oluşan akşam zirvesi",
+        "64.0 dakika gibi çok uzun bir medyan oturum süresi",
+        "Sadece 17 oturumda ortalama 23.5 parça barındıran dev seanslar"
+      ],
+      "recommended_mood": "Uzun Soluklu Ritimler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-81": {
+      "catalog": "LP-81",
+      "persona_title": "Pazartesi Ritim Kaşifi",
+      "vibe_tag": "Dinamik & Şehirli",
+      "summary": "Pazartesi günleri saat 16:00'da zirve yapan dinleyici, Shubh liderliğindeki rap parçalarıyla hız kesmiyor. 42 oturum boyunca ortalama 9.5 parça dinleyerek gününü tempolu tutuyor.",
+      "highlights": [
+        "Pazartesi günleri saat 16:00'da yoğunlaşan dinamik dinleme seansları",
+        "Shubh önderliğinde %6.0 oranında öne çıkan rap odaklı sanatçı tercihi",
+        "Toplam 42 oturumda ortalama 9.5 parça ile istikrarlı akış"
+      ],
+      "recommended_mood": "Sokak Ritimleri ve Flow",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-82": {
+      "catalog": "LP-82",
+      "persona_title": "Şafak Vakti New Waver",
+      "vibe_tag": "Nostaljik & Gececi",
+      "summary": "Cuma sabaha karşı saat 05:00'te uyanık kalan dinleyici, Elton John ve Madonna gibi isimlerle new wave esintileri arıyor. 56.5 dakikalık medyan oturum süresiyle derinlere dalıyor.",
+      "highlights": [
+        "Cuma günleri sabaha karşı saat 05:00'te gözlenen tepe dinleme saati",
+        "24 uzun oturumda medyan 56.5 dakikalık kesintisiz müzik maratonu",
+        "%19.5 oranında gece kuşu alışkanlığı ve dengeli sanatçı dağılımı"
+      ],
+      "recommended_mood": "80ler Synth ve Şafak",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-83": {
+      "catalog": "LP-83",
+      "persona_title": "Hafta İçi Funk Delisi",
+      "vibe_tag": "Groovy & Odaklı",
+      "summary": "Hafta sonu hiç müzik açmayan dinleyici, Pazartesi saat 19:00'da Gorillaz ile funk ritimlerine kilitleniyor. 30 oturum boyunca hafta içi rutini bozulmuyor.",
+      "highlights": [
+        "Hafta sonu sıfır dinleme oranıyla tamamen hafta içine odaklanmış",
+        "Pazartesi günleri saat 19:00'da zirve yapan funk seansları",
+        "Gorillaz liderliğinde 30 oturumluk düzenli müzik akışı"
+      ],
+      "recommended_mood": "Pazartesi Akşamı Groovu",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-84": {
+      "catalog": "LP-84",
+      "persona_title": "Gece Yarısı Metal Fırtınası",
+      "vibe_tag": "Karanlık & Agresif",
+      "summary": "Zamanının %73.8'ini geceleri geçiren bu dinleyici, Pazartesi gece yarısı Linkin Park eşliğinde nu metal patlaması yaşıyor. 27 oturumda uzun soluklu keşifler yapıyor.",
+      "highlights": [
+        "Zamanın ezici çoğunluğu olan %73.8 oranında gece dinlemeleri",
+        "Pazartesi gecesi saat 00:00'da doruğa ulaşan nu metal enerjisi",
+        "Linkin Park önderliğinde 36 çalma ve %9.0 sanatçı payı"
+      ],
+      "recommended_mood": "Gece Yarısı Ağır Ritimler",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-85": {
+      "catalog": "LP-85",
+      "persona_title": "Perşembe Akşamı Seyyahı",
+      "vibe_tag": "Alternatif & Akışkan",
+      "summary": "Perşembe saat 18:00'de Rohne eşliğinde alternatif dünyalara dalan dinleyici, kısa ve sık 76 oturum gerçekleştiriyor. Günlük akışında müziği küçük porsiyonlar halinde tüketiyor.",
+      "highlights": [
+        "76 oturum ile en yüksek seans sayısına ulaşan aktif dinleyici",
+        "Perşembe günleri saat 18:00'de iş çıkışı zirve yapan popo",
+        "Oturum başına ortalama 5.3 parça ile kısa ve öz dinleme"
+      ],
+      "recommended_mood": "Gün Batımı Alternatif Akış",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-86": {
+      "catalog": "LP-86",
+      "persona_title": "Pazar Günü Pop Bağımlısı",
+      "vibe_tag": "Renkli & Enerjik",
+      "summary": "Pazar öğle saatlerinde Marina & the Diamonds ve Kim Petras ile enerjiyi tazeleyen dinleyici, hafta sonunu rock ve pop hitleriyle karşılıyor. Zamanının %42.2'sini hafta sonuna yayıyor.",
+      "highlights": [
+        "Pazar günleri saat 12:00'de zirve yapan hafta sonu keyfi",
+        "Zamanın %42.2'sini hafta sonuna ayıran sosyal dinleyici profili",
+        "Marina & the Diamonds ve Kim Petras ile %6.0 pay"
+      ],
+      "recommended_mood": "Pazar Öğleni Işıltısı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-87": {
+      "catalog": "LP-87",
+      "persona_title": "Pazartesi Ses Laboratuvarı",
+      "vibe_tag": "Deneysel & Geniş",
+      "summary": "Pazartesi 17:00'de BBC Radiophonic Workshop ile radyo frekanslarında kaybolan dinleyici, 63.9 dakikalık dev medyan oturum süresine sahip. Çeşitlilik oranıyla tam bir keşifci.",
+      "highlights": [
+        "63.9 dakika ile en uzun medyan oturum süresine sahip maratoncu",
+        "Pazartesi günleri saat 17:00'de açılan deneysel ses kapıları",
+        "%62.3 oranındaki yüksek çeşitlilikle geniş sanatçı yelpazesi"
+      ],
+      "recommended_mood": "Deneysel Dalgalar ve Frekanslar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-88": {
+      "catalog": "LP-88",
+      "persona_title": "Perşembe Sabahı Hızlanması",
+      "vibe_tag": "Hızlı & Karışık",
+      "summary": "Perşembe sabahı saat 09:00'da mgk ve Linkin Park ile güne zinde başlayan dinleyici, kısa oturumlarla hızlıca parça tüketiyor. Güne tempolu bir başlangıç yapmayı seviyor.",
+      "highlights": [
+        "Perşembe günleri sabah saat 09:00'da iş/okul başlangıç zirvesi",
+        "mgk liderliğinde %10.0 gibi yüksek bir tekil sanatçı payı",
+        "Oturum başına ortalama 8.5 parça ile pratik müzik akışı"
+      ],
+      "recommended_mood": "Sabah Trafiği ve Rock",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-89": {
+      "catalog": "LP-89",
+      "persona_title": "Cumartesi Şafak İdolü",
+      "vibe_tag": "K-Pop & Gececi",
+      "summary": "Cumartesi sabaha karşı saat 05:00'te aespa ve Stray Kids ile coşan dinleyici, %14.0'lük aespa payıyla favorisine sadık. Geceleri ve hafta sonunu K-Pop ile aydınlatıyor.",
+      "highlights": [
+        "Cumartesi sabaha karşı saat 05:00'te yaşanan K-Pop zirvesi",
+        "aespa parantezinde %14.0 ile en yüksek sanatçı yoğunluğu",
+        "Düşük çeşitlilik (%15.8) ile favori gruplara mutlak sadakat"
+      ],
+      "recommended_mood": "Gece Yarısı K-Pop Kulübü",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-90": {
+      "catalog": "LP-90",
+      "persona_title": "Gece Yarısı Klasik Rockçısı",
+      "vibe_tag": "Derin & Nostaljik",
+      "summary": "Cumartesi gecesi saat 02:00'de Oasis ve Muse ile klasik rock marşları söyleyen dinleyici, zamanının %53.0'ünü geceleri harcıyor. 33 oturum boyunca geceye ses veriyor.",
+      "highlights": [
+        "Zamanının %53.0 gibi büyük kısmını gece saatlerine ayıran fanatik",
+        "Cumartesi gecesi saat 02:00'de doruğa çıkan klasik rock keyfi",
+        "Oasis ve Muse paylaşımlı zirvesiyle efsanevi şarkı seçimleri"
+      ],
+      "recommended_mood": "Gece Yarısı Oasis Akustik",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-91": {
+      "catalog": "LP-91",
+      "persona_title": "Cuma Akşamı Ritim Gezgini",
+      "vibe_tag": "Dinamik & Akışkan",
+      "summary": "Cuma günleri saat 18:00'de zirve yapan dinleyici, favori sanatçısı Alpha Rhythm eşliğinde 35 oturumluk dengeli bir müzikal yolculuk sürüyor.",
+      "highlights": [
+        "Toplam 400 çalınmada 225 farklı sanatçı keşfedildi.",
+        "Oturum başı ortalama 11.4 parça dinleniyor.",
+        "Zirve saat 18:00 ve Cuma gününe denk geliyor."
+      ],
+      "recommended_mood": "Elektronik Akış Rotaları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-92": {
+      "catalog": "LP-92",
+      "persona_title": "Hafta Sonu Alternatif Kaşifi",
+      "vibe_tag": "Meraklı & Çeşitli",
+      "summary": "Çarşamba günleri saat 17:00'de başlayan ritmini hafta sonuna taşıyan dinleyici, Systemabsturz odaklı 41 oturum gerçekleştiriyor.",
+      "highlights": [
+        "Çeşitlilik oranı %60.0 gibi yüksek bir seviyede.",
+        "Dinlemelerin %31.2 kadarı hafta sonuna yayılıyor.",
+        "Toplam 400 çalınmada 240 benzersiz sanatçı yer alıyor."
+      ],
+      "recommended_mood": "Alternatif Hafta Sonu Tınıları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-93": {
+      "catalog": "LP-93",
+      "persona_title": "Gece Kuşu Klasikçisi",
+      "vibe_tag": "Nostaljik & Gececi",
+      "summary": "Gecenin ilerleyen saatlerinde, özellikle 02:00'de canlanan bu dinleyici, The Cars liderliğinde yoğun bir gece mesaisi yapıyor.",
+      "highlights": [
+        "Gece dinleme oranı %62.0 gibi oldukça yüksek.",
+        "Favori sanatçı The Cars 32 kez çalındı.",
+        "Çarşamba geceleri dinlemelerde belirgin bir zirve var."
+      ],
+      "recommended_mood": "Gece Yarısı Klasikleri",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-94": {
+      "catalog": "LP-94",
+      "persona_title": "Akustik ve Yeni Dalga",
+      "vibe_tag": "Derin & Klasik",
+      "summary": "Salı günleri saat 20:00'de orkestral eserlere yönelen dinleyici, Sergei Prokofiev ağırlıklı uzun oturumlar tercih ediyor.",
+      "highlights": [
+        "Medyan oturum süresi 31.5 dakika ile oldukça uzun.",
+        "En çok çalınan sanatçı payı %17.2 oranına ulaşıyor.",
+        "Toplam 34 oturumda 400 şarkı dinlendi."
+      ],
+      "recommended_mood": "Senfonik Akşam Rapsodisi",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-95": {
+      "catalog": "LP-95",
+      "persona_title": "Hafta Sonu Maratoncusu",
+      "vibe_tag": "Uzun & Kesintisiz",
+      "summary": "Cumartesi akşamı saat 21:00'de zirve yapan bu dinleyici, µ-Ziq eşliğinde ortalama 65.9 dakikalık devasa oturumlar yapıyor.",
+      "highlights": [
+        "Oturum başı ortalama 21.1 parça çalınıyor.",
+        "Dinlemelerin %47.5 kadarı hafta sonuna odaklanıyor.",
+        "Toplam 19 oturumda 400 parça tüketildi."
+      ],
+      "recommended_mood": "Kesintisiz Uzun Maratonlar",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-96": {
+      "catalog": "LP-96",
+      "persona_title": "Erken Kalkan Ambiyansçı",
+      "vibe_tag": "Sakin & Odaklı",
+      "summary": "Cumartesi sabahı saat 07:00'de güne başlayan dinleyici, Coppice Halifax önderliğinde huzurlu ve istikrarlı bir akış yaratıyor.",
+      "highlights": [
+        "Zirve saat sabah 07:00 olarak dikkat çekiyor.",
+        "Toplam 42 oturumda 85 benzersiz sanatçı ağırlandı.",
+        "Dominant tür ambient müzikten oluşuyor."
+      ],
+      "recommended_mood": "Sabah Ambiyans Tınıları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-97": {
+      "catalog": "LP-97",
+      "persona_title": "Gündüz Prog-Rock Yolcusu",
+      "vibe_tag": "Psychedelic & Geniş",
+      "summary": "Perşembe öğleden sonra saat 14:00'te Pink Floyd ile derinleşen dinleyici, gece saatlerinde de müziği bırakmıyor.",
+      "highlights": [
+        "Gece dinleme oranı %36.5 seviyesinde seyrediyor.",
+        "Toplam 400 çalınmada 199 farklı sanatçı keşfedildi.",
+        "Medyan oturum süresi 41.5 dakika sürüyor."
+      ],
+      "recommended_mood": "Progresif Gündüz Rüyaları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-98": {
+      "catalog": "LP-98",
+      "persona_title": "Kısa ve Yoğun Odak",
+      "vibe_tag": "Kompakt & Net",
+      "summary": "Perşembe saat 19:00'de hız kazanan dinleyici, The Beatles ağırlıklı kısa ama sık oturumlar tercih ediyor.",
+      "highlights": [
+        "Toplam 69 oturumda ortalama 5.8 parça dinleniyor.",
+        "Çeşitlilik oranı %14.5 ile oldukça düşük.",
+        "The Beatles, 48 çalınma ile açık ara favori."
+      ],
+      "recommended_mood": "Hızlı Rock Patlamaları",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-99": {
+      "catalog": "LP-99",
+      "persona_title": "Pazartesi Indie Tutkunu",
+      "vibe_tag": "Canlı & Dinamik",
+      "summary": "Pazartesi günleri saat 13:00'de hareketlenen dinleyici, Kiltro parçalarıyla haftaya enerjik bir başlangıç yapıyor.",
+      "highlights": [
+        "Zirve gün ve saat Pazartesi 13:00 olarak belirlendi.",
+        "Kiltro 45 çalınma ile en popüler sanatçı konumunda.",
+        "Hafta sonu dinleme oranı sadece %1.2."
+      ],
+      "recommended_mood": "Hafta Başı Indie Akışı",
+      "source": "gemini-3.5-flash-lite"
+    },
+    "LP-100": {
+      "catalog": "LP-100",
+      "persona_title": "Gececi Podcast ve Rocksever",
+      "vibe_tag": "Gece & Konuşma",
+      "summary": "Cuma gecesi 22:00'de hız alan bu dinleyici, kısa oturumlarla geceyi dolduran yüksek bir seans frekansına sahip.",
+      "highlights": [
+        "Toplam 141 oturumla en çok seans açan dinleyici.",
+        "Oturum başı ortalama sadece 2.8 parça dinleniyor.",
+        "Gece dinleme oranı %46.5 gibi yüksek bir oranda."
+      ],
+      "recommended_mood": "Gece Yarısı Söyleşileri",
+      "source": "gemini-3.5-flash-lite"
+    }
+  }
+}
